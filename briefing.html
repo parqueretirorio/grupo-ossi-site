@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Briefing do projeto — Grupo OSSI</title>
+  <meta name="description" content="Conte o seu projeto ao Grupo OSSI e solicite um orçamento. Não é necessário entender de tecnologia.">
+  <meta name="theme-color" content="#0d2b4e">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="pagina-briefing">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="marca" href="index.html" aria-label="Grupo OSSI — página inicial">
+        <img src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span class="marca-texto"><strong>GRUPO OSSI</strong><span>Soluções Digitais</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal"><span></span><span class="sr-only">Abrir menu</span></button>
+      <nav id="nav-principal" class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html#solucoes">Soluções</a></li>
+          <li><a href="index.html#como-funciona">Como funciona</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+          <li><a class="btn btn-primario" href="briefing.html">Solicitar orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="briefing-page">
+    <div class="container briefing-wrap" id="briefing-app" aria-live="polite">
+      <noscript><div class="painel aviso aviso-erro">Para preencher o briefing é necessário ativar o JavaScript no navegador.</div></noscript>
+      <div class="carregando-tela" id="carregando">Carregando o formulário…</div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <h2>GRUPO OSSI — SOLUÇÕES DIGITAIS</h2>
+        <p>Sites, lojas virtuais, aplicativos, sistemas de gestão, plataformas, automações e integrações.</p>
+        <p data-config-show="empresa.razaoSocial,empresa.cnpj"><span data-config="empresa.razaoSocial"></span><span data-config-show="empresa.cnpj"> — CNPJ <span data-config="empresa.cnpj"></span></span></p>
+      </div>
+      <div>
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="index.html#solucoes">Soluções</a></li>
+          <li><a href="briefing.html">Solicitar orçamento</a></li>
+          <li><a href="politica-de-privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li data-config-show="empresa.email"><a data-config-href="email" href="#"><span data-config="empresa.email"></span></a></li>
+          <li data-config-show="empresa.whatsapp"><a data-config-href="whatsapp" href="#" rel="noopener" target="_blank">WhatsApp <span data-config="empresa.telefoneExibicao"></span></a></li>
+          <li><a href="briefing.html">Envie seu projeto pelo briefing</a></li>
+        </ul>
+      </div>
+      <p class="rodape-base">© <span data-ano></span> Grupo OSSI — Soluções Digitais. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/validators.js"></script>
+  <script src="assets/js/help.js"></script>
+  <script src="assets/js/briefing.js"></script>
+</body>
+</html>

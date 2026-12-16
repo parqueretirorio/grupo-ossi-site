@@ -1,0 +1,10 @@
+# Arquivos internos do backend não podem ser acessados pelo navegador
+<FilesMatch "^(config|config\.sample|bootstrap)\.php$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,3326 @@
+{
+ "version": "1.0.0",
+ "brand": "GRUPO OSSI — SOLUÇÕES DIGITAIS",
+ "uploads": {
+  "maxFiles": 10,
+  "maxFileMB": 10,
+  "maxTotalMB": 40,
+  "extensions": [
+   "jpg",
+   "jpeg",
+   "png",
+   "gif",
+   "webp",
+   "pdf",
+   "doc",
+   "docx",
+   "odt",
+   "txt",
+   "rtf",
+   "xls",
+   "xlsx",
+   "ods",
+   "csv",
+   "ppt",
+   "pptx",
+   "odp"
+  ]
+ },
+ "steps": [
+  {
+   "id": "solicitante",
+   "title": "Seus dados",
+   "short": "Seus dados",
+   "intro": "Precisamos saber quem está apresentando o projeto para podermos retornar o contato. Estes quatro campos são os únicos obrigatórios.",
+   "questions": [
+    {
+     "id": "nome",
+     "label": "Nome completo",
+     "type": "text",
+     "help": {
+      "meaning": "É o seu nome, como consta em seus documentos.",
+      "why": "Usamos o nome para identificar a solicitação e para nos dirigirmos corretamente a você no retorno.",
+      "how": "Escreva nome e sobrenome completos, sem abreviações.",
+      "example": "“Maria Aparecida dos Santos Oliveira”."
+     },
+     "required": true,
+     "autocomplete": "name",
+     "maxlength": 120,
+     "placeholder": "Seu nome completo"
+    },
+    {
+     "id": "cpf",
+     "label": "CPF",
+     "type": "cpf",
+     "help": {
+      "meaning": "É o número do seu Cadastro de Pessoa Física, com 11 dígitos.",
+      "why": "O CPF serve apenas para identificar quem fez a solicitação e para uma eventual formalização comercial (proposta e contrato). Ele é armazenado de forma protegida, não aparece em áreas públicas e não é enviado em notificações.",
+      "how": "Digite somente os números; a pontuação é colocada automaticamente. Mesmo que o projeto seja de uma empresa, informe o CPF da pessoa responsável pelo contato.",
+      "example": "“123.456.789-09”."
+     },
+     "required": true,
+     "autocomplete": "off",
+     "inputmode": "numeric",
+     "placeholder": "000.000.000-00"
+    },
+    {
+     "id": "celular",
+     "label": "Celular / WhatsApp",
+     "type": "tel",
+     "help": {
+      "meaning": "É o número de celular em que podemos falar com você, de preferência com WhatsApp.",
+      "why": "Muitas dúvidas sobre o projeto são resolvidas mais rápido em uma conversa. Esse é o principal canal para darmos continuidade ao atendimento.",
+      "how": "Digite o DDD e o número. A formatação é feita automaticamente.",
+      "example": "“(21) 98765-4321”."
+     },
+     "required": true,
+     "autocomplete": "tel-national",
+     "inputmode": "tel",
+     "placeholder": "(00) 00000-0000"
+    },
+    {
+     "id": "email",
+     "label": "E-mail",
+     "type": "email",
+     "help": {
+      "meaning": "É o endereço de e-mail que você usa e consulta com frequência.",
+      "why": "Usamos o e-mail para enviar a proposta, documentos e materiais do projeto.",
+      "how": "Informe um e-mail completo e confira se não há erro de digitação.",
+      "example": "“maria.oliveira@empresa.com.br”."
+     },
+     "required": true,
+     "autocomplete": "email",
+     "inputmode": "email",
+     "maxlength": 160,
+     "placeholder": "voce@exemplo.com.br"
+    }
+   ]
+  },
+  {
+   "id": "projeto",
+   "title": "Sobre o projeto",
+   "short": "Projeto",
+   "intro": "Conte o essencial: para quem é, qual o objetivo e o que levou você a buscar uma solução.",
+   "questions": [
+    {
+     "id": "projeto_nome",
+     "label": "Qual nome gostaria de dar ao projeto?",
+     "type": "text",
+     "help": {
+      "meaning": "É um nome para identificarmos o projeto nas conversas. Não precisa ser o nome definitivo nem uma marca registrada.",
+      "why": "Ajuda a organizar a comunicação, principalmente quando uma mesma pessoa ou empresa tem mais de um projeto conosco.",
+      "how": "Use um nome curto. Se ainda não pensou nisso, pode deixar em branco ou usar uma descrição simples.",
+      "example": "“Portal do Associado” ou “Sistema de pedidos da padaria”."
+     },
+     "maxlength": 120,
+     "placeholder": "Ex.: Portal do Associado"
+    },
+    {
+     "id": "projeto_para",
+     "label": "O projeto é para pessoa física, empresa, instituição ou outra organização?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber quem será o dono ou responsável pela solução.",
+      "why": "Empresas, órgãos públicos, escolas e associações costumam ter regras, processos de aprovação e necessidades diferentes, o que influencia a proposta.",
+      "how": "Escolha a opção que melhor representa quem vai usar ou contratar a solução. Se quiser, detalhe no campo abaixo.",
+      "example": "“Empresa — uma clínica odontológica com duas unidades”."
+     },
+     "options": [
+      {
+       "value": "pessoa_fisica",
+       "label": "Pessoa física"
+      },
+      {
+       "value": "empresa",
+       "label": "Empresa"
+      },
+      {
+       "value": "instituicao",
+       "label": "Instituição (pública, de ensino ou de saúde)"
+      },
+      {
+       "value": "organizacao",
+       "label": "Associação, ONG, cooperativa ou outra organização"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei / prefiro explicar"
+      }
+     ],
+     "detail": {
+      "label": "Quer detalhar? (opcional)",
+      "help": {
+       "meaning": "Espaço para explicar melhor quem é o responsável pelo projeto.",
+       "why": "Às vezes a situação não cabe exatamente em uma opção, por exemplo, um projeto que nasce como pessoa física e depois vira empresa.",
+       "how": "Escreva em uma ou duas frases.",
+       "example": "“Sou profissional autônomo, mas pretendo abrir empresa no próximo ano”."
+      }
+     }
+    },
+    {
+     "id": "ramo",
+     "label": "Qual é o ramo de atividade?",
+     "type": "text",
+     "help": {
+      "meaning": "É o setor em que você, sua empresa ou instituição atua.",
+      "why": "Cada ramo tem rotinas, termos e exigências próprias (por exemplo, saúde, educação e comércio têm regras diferentes). Conhecer o ramo nos ajuda a entender o contexto.",
+      "how": "Descreva com suas palavras, de forma simples.",
+      "example": "“Comércio de materiais de construção” ou “Escola de idiomas”."
+     },
+     "maxlength": 160,
+     "placeholder": "Ex.: Clínica veterinária"
+    },
+    {
+     "id": "objetivo",
+     "label": "Qual é o principal objetivo do projeto?",
+     "type": "textarea",
+     "help": {
+      "meaning": "É o que você quer alcançar com a solução, o resultado mais importante.",
+      "why": "O objetivo orienta todas as decisões do projeto. Com ele claro, conseguimos sugerir o caminho mais adequado e evitar funções desnecessárias.",
+      "how": "Pense em uma frase que comece com “Quero…” ou “Precisamos…”.",
+      "example": "“Quero que meus clientes consigam fazer pedidos pela internet sem precisar ligar”."
+     },
+     "placeholder": "Ex.: Quero vender meus produtos pela internet"
+    },
+    {
+     "id": "motivacao",
+     "label": "O que motivou a criação dessa solução?",
+     "type": "textarea",
+     "help": {
+      "meaning": "É o fato ou a situação que fez você procurar uma solução agora.",
+      "why": "Entender a motivação mostra o que é urgente e o que é mais importante para você.",
+      "how": "Conte o que aconteceu ou o que mudou para essa necessidade surgir.",
+      "example": "“A empresa cresceu e as planilhas não dão mais conta dos pedidos”."
+     }
+    },
+    {
+     "id": "problema",
+     "label": "Qual problema deseja resolver?",
+     "type": "textarea",
+     "help": {
+      "meaning": "É a dificuldade que existe hoje e que a solução deve eliminar ou reduzir.",
+      "why": "Uma solução bem feita começa por um problema bem entendido. Às vezes o problema pode ser resolvido de forma mais simples do que se imagina.",
+      "how": "Descreva a dificuldade e, se possível, as consequências dela (tempo perdido, erros, custos, reclamações).",
+      "example": "“Perdemos agendamentos porque os horários ficam anotados em papel e há conflitos”."
+     }
+    },
+    {
+     "id": "situacao",
+     "label": "O projeto já existe ou está começando do zero?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se já existe algo funcionando (um site, um sistema, um aplicativo) ou se tudo será criado agora.",
+      "why": "Melhorar algo existente, substituir ou começar do zero exige trabalhos diferentes, como aproveitamento de dados e migração.",
+      "how": "Escolha a opção mais próxima e, se quiser, explique no campo de detalhes.",
+      "example": "“Já existe um site antigo e quero substituir por um novo”."
+     },
+     "options": [
+      {
+       "value": "do_zero",
+       "label": "Está começando do zero"
+      },
+      {
+       "value": "melhorar",
+       "label": "Já existe e quero melhorar"
+      },
+      {
+       "value": "substituir",
+       "label": "Já existe e quero substituir por um novo"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Se já existe, conte como está hoje (opcional)",
+      "help": {
+       "meaning": "Espaço para descrever o que já existe.",
+       "why": "Sabendo o que já funciona, podemos avaliar o que aproveitar e o que precisa mudar.",
+       "how": "Informe o que existe, quem fez e o que não funciona bem. Se tiver o endereço, cole aqui.",
+       "example": "“Temos um site feito em 2018 que não funciona bem no celular: www.exemplo.com.br”."
+      }
+     }
+    },
+    {
+     "id": "referencia_existe",
+     "label": "Existe algum projeto semelhante que sirva de referência?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se você conhece alguma solução parecida com o que imagina, seja de concorrentes ou de outras áreas.",
+      "why": "Uma referência mostra rapidamente o que você espera e economiza muitas explicações.",
+      "how": "Responda sim ou não. Se sim, diga qual é e o que você gosta nela.",
+      "example": "“Sim, o aplicativo de agendamento de uma rede de salões”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Qual é e o que você gosta nele? (opcional)",
+      "help": {
+       "meaning": "Espaço para nomear a referência e explicar o que chama sua atenção.",
+       "why": "Saber o que você gosta (e o que não gosta) evita que copiemos algo que não interessa.",
+       "how": "Cite o nome e o motivo. Os links podem ir na pergunta seguinte.",
+       "example": "“Gosto de como o cliente escolhe o horário em poucos toques”."
+      }
+     }
+    },
+    {
+     "id": "referencia_links",
+     "label": "Informe links de sites, aplicativos ou sistemas que considera interessantes",
+     "type": "links",
+     "help": {
+      "meaning": "São endereços na internet de soluções que você acha interessantes, em qualquer aspecto.",
+      "why": "Visitar as referências nos ajuda a entender suas preferências de funcionamento e de aparência.",
+      "how": "Cole um link por linha. Pode ser de site, de aplicativo na loja (Google Play / App Store) ou de vídeo demonstrativo.",
+      "example": "“https://www.exemplo.com.br”."
+     },
+     "placeholder": "https://...\nhttps://..."
+    }
+   ]
+  },
+  {
+   "id": "solucao",
+   "title": "Tipo de solução",
+   "short": "Solução",
+   "intro": "Marque uma ou mais opções. Se tiver dúvida, toque no (?) de cada opção ou marque “Ainda não sei”.",
+   "questions": [
+    {
+     "id": "tipos",
+     "label": "Que tipo de solução você imagina?",
+     "type": "multi",
+     "help": {
+      "meaning": "Queremos saber que tipo de solução digital você imagina para o seu projeto.",
+      "why": "O tipo de solução define a tecnologia, o tamanho da equipe e o prazo. Também libera perguntas específicas mais à frente.",
+      "how": "Marque quantas opções quiser. Cada opção tem uma explicação no ícone (?). Se não souber, marque “Ainda não sei qual solução é a mais adequada”.",
+      "example": "Uma loja que também quer um aplicativo marcaria “Loja virtual” e “Aplicativo para celular”."
+     },
+     "options": [
+      {
+       "value": "site",
+       "label": "Site institucional",
+       "help": {
+        "meaning": "Site que apresenta a empresa, seus serviços e formas de contato.",
+        "example": "Site de um escritório de contabilidade com páginas “Quem somos”, “Serviços” e “Contato”."
+       }
+      },
+      {
+       "value": "blog",
+       "label": "Blog ou portal de conteúdo",
+       "help": {
+        "meaning": "Site focado em publicar artigos, notícias ou materiais com frequência.",
+        "example": "Portal de notícias de uma cidade ou blog de dicas de saúde."
+       }
+      },
+      {
+       "value": "loja",
+       "label": "Loja virtual",
+       "help": {
+        "meaning": "Site onde o cliente escolhe produtos, paga e recebe o pedido.",
+        "example": "Loja on-line de roupas com pagamento por Pix e cartão."
+       }
+      },
+      {
+       "value": "app",
+       "label": "Aplicativo para celular",
+       "help": {
+        "meaning": "Programa instalado no celular a partir da Google Play ou da App Store.",
+        "example": "Aplicativo para clientes acompanharem pedidos e receberem avisos."
+       }
+      },
+      {
+       "value": "erp",
+       "label": "Sistema de gestão (ERP)",
+       "help": {
+        "meaning": "Sistema que organiza as áreas da empresa em um só lugar: financeiro, estoque, vendas, compras etc.",
+        "example": "Sistema que controla vendas, estoque e contas a pagar de uma distribuidora."
+       }
+      },
+      {
+       "value": "sistema_admin",
+       "label": "Sistema administrativo",
+       "help": {
+        "meaning": "Sistema para a equipe interna controlar uma rotina específica.",
+        "example": "Sistema para controlar protocolos e processos de um escritório."
+       }
+      },
+      {
+       "value": "plataforma",
+       "label": "Plataforma digital",
+       "help": {
+        "meaning": "Solução on-line que conecta pessoas ou oferece um serviço, geralmente com cadastro de usuários.",
+        "example": "Plataforma que conecta alunos e professores particulares."
+       }
+      },
+      {
+       "value": "area_cliente",
+       "label": "Área restrita para clientes",
+       "help": {
+        "meaning": "Espaço com login onde cada cliente vê suas próprias informações.",
+        "example": "Área onde o cliente baixa boletos, contratos e relatórios."
+       }
+      },
+      {
+       "value": "portal_servicos",
+       "label": "Portal de serviços",
+       "help": {
+        "meaning": "Site que reúne vários serviços que o público pode solicitar ou consultar on-line.",
+        "example": "Portal onde moradores solicitam serviços e acompanham pedidos."
+       }
+      },
+      {
+       "value": "intranet",
+       "label": "Intranet",
+       "help": {
+        "meaning": "Site interno, acessado apenas pelos funcionários.",
+        "example": "Intranet com comunicados, documentos e aniversariantes do mês."
+       }
+      },
+      {
+       "value": "agendamento",
+       "label": "Sistema de agendamento",
+       "help": {
+        "meaning": "Solução para marcar horários, reservas ou atendimentos.",
+        "example": "Agenda on-line de uma clínica, com confirmação por WhatsApp."
+       }
+      },
+      {
+       "value": "automacao",
+       "label": "Automação de processos",
+       "help": {
+        "meaning": "Fazer com que tarefas repetitivas aconteçam sozinhas, sem trabalho manual.",
+        "example": "Enviar automaticamente a cobrança quando uma conta vence."
+       }
+      },
+      {
+       "value": "integracao",
+       "label": "Integração entre sistemas",
+       "help": {
+        "meaning": "Fazer sistemas diferentes trocarem informações automaticamente.",
+        "example": "Pedidos da loja virtual entrarem sozinhos no sistema financeiro."
+       }
+      },
+      {
+       "value": "ia",
+       "label": "Inteligência artificial",
+       "help": {
+        "meaning": "Uso de IA para entender textos, responder perguntas, classificar informações ou gerar conteúdo.",
+        "example": "Assistente que responde dúvidas de clientes com base nos documentos da empresa."
+       }
+      },
+      {
+       "value": "outro",
+       "label": "Outro",
+       "help": {
+        "meaning": "Uma solução que não está na lista.",
+        "example": "Totem de autoatendimento ou painel de senhas."
+       }
+      },
+      {
+       "value": "nao_sei_solucao",
+       "label": "Ainda não sei qual solução é a mais adequada",
+       "help": {
+        "meaning": "Você conhece o problema, mas não sabe qual tipo de solução resolve melhor. Nós ajudamos a definir.",
+        "example": "“Quero organizar meus atendimentos, mas não sei se preciso de site ou sistema”."
+       }
+      }
+     ]
+    },
+    {
+     "id": "tipos_explicacao",
+     "label": "Quer explicar a sua escolha?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço livre para explicar por que escolheu essas opções ou o que imagina.",
+      "why": "Às vezes o nome da opção não traduz exatamente a ideia. Sua explicação evita mal-entendidos.",
+      "how": "Escreva com suas palavras, como se estivesse contando para alguém.",
+      "example": "“Quero um site para apresentar a empresa e, depois, uma área onde os clientes baixem notas fiscais”."
+     }
+    },
+    {
+     "id": "loja_qtd_produtos",
+     "label": "Loja virtual: quantos produtos, aproximadamente, serão vendidos?",
+     "type": "choice",
+     "help": {
+      "meaning": "É a quantidade aproximada de itens diferentes que a loja terá.",
+      "why": "O número de produtos influencia a forma de cadastro (manual ou importação), a busca e os filtros.",
+      "how": "Escolha a faixa mais próxima. Não precisa ser exato.",
+      "example": "“Cerca de 300 produtos, entre tamanhos e cores”."
+     },
+     "options": [
+      {
+       "value": "ate_50",
+       "label": "Até 50"
+      },
+      {
+       "value": "51_500",
+       "label": "De 51 a 500"
+      },
+      {
+       "value": "501_5000",
+       "label": "De 501 a 5.000"
+      },
+      {
+       "value": "mais_5000",
+       "label": "Mais de 5.000"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "loja"
+      ]
+     },
+     "group": "Perguntas sobre a loja virtual"
+    },
+    {
+     "id": "loja_tipo_produto",
+     "label": "Loja virtual: o que será vendido?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se você vende produtos físicos (enviados ao cliente), digitais (como cursos e arquivos) ou serviços.",
+      "why": "Produtos físicos exigem cálculo de frete e controle de estoque; produtos digitais exigem liberação automática de acesso.",
+      "how": "Escolha a opção que corresponde ao que você vende.",
+      "example": "“Produtos físicos: roupas e acessórios”."
+     },
+     "options": [
+      {
+       "value": "fisicos",
+       "label": "Produtos físicos"
+      },
+      {
+       "value": "digitais",
+       "label": "Produtos digitais (cursos, arquivos, assinaturas)"
+      },
+      {
+       "value": "servicos",
+       "label": "Serviços"
+      },
+      {
+       "value": "misto",
+       "label": "Mais de um tipo"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "loja"
+      ]
+     }
+    },
+    {
+     "id": "loja_pagamentos",
+     "label": "Loja virtual: quais formas de pagamento deseja oferecer?",
+     "type": "multi",
+     "help": {
+      "meaning": "São as formas que o cliente poderá usar para pagar.",
+      "why": "Cada forma de pagamento depende de um serviço intermediário (como bancos e plataformas de pagamento), com custos e prazos próprios.",
+      "how": "Marque todas as que deseja. Se não souber, marque “Não sei”.",
+      "example": "“Pix e cartão de crédito em até 6 vezes”."
+     },
+     "options": [
+      {
+       "value": "pix",
+       "label": "Pix"
+      },
+      {
+       "value": "cartao",
+       "label": "Cartão de crédito/débito"
+      },
+      {
+       "value": "boleto",
+       "label": "Boleto"
+      },
+      {
+       "value": "outro",
+       "label": "Outra"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "loja"
+      ]
+     }
+    },
+    {
+     "id": "loja_entrega",
+     "label": "Loja virtual: como os pedidos chegarão aos clientes?",
+     "type": "multi",
+     "help": {
+      "meaning": "Queremos saber como o produto será entregue.",
+      "why": "A forma de entrega define se será preciso calcular frete automaticamente ou integrar com transportadoras.",
+      "how": "Marque as opções que pretende usar.",
+      "example": "“Correios para outras cidades e retirada na loja para clientes locais”."
+     },
+     "options": [
+      {
+       "value": "correios",
+       "label": "Correios"
+      },
+      {
+       "value": "transportadora",
+       "label": "Transportadora"
+      },
+      {
+       "value": "entrega_propria",
+       "label": "Entrega própria / motoboy"
+      },
+      {
+       "value": "retirada",
+       "label": "Retirada no local"
+      },
+      {
+       "value": "nao_se_aplica",
+       "label": "Não se aplica (produto digital ou serviço)"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "loja"
+      ]
+     }
+    },
+    {
+     "id": "loja_marketplaces",
+     "label": "Loja virtual: você vende ou pretende vender em marketplaces?",
+     "type": "choice",
+     "help": {
+      "meaning": "Marketplaces são grandes sites que vendem produtos de várias lojas.",
+      "why": "Integrar a loja com marketplaces evita cadastrar o mesmo produto e o mesmo estoque em vários lugares.",
+      "how": "Responda e, se sim, informe quais.",
+      "example": "“Sim, já vendemos em um marketplace e queremos unificar o estoque”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais marketplaces? (opcional)",
+      "help": {
+       "meaning": "Nome dos marketplaces em que vende ou pretende vender.",
+       "why": "Cada marketplace tem uma forma própria de integração.",
+       "how": "Liste os nomes separados por vírgula.",
+       "example": "“Mercado Livre, Shopee”."
+      }
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "loja"
+      ]
+     }
+    },
+    {
+     "id": "app_plataformas",
+     "label": "Aplicativo: em quais celulares ele deve funcionar?",
+     "type": "multi",
+     "help": {
+      "meaning": "Os celulares usam principalmente dois sistemas: Android (a maioria das marcas) e iOS (iPhone).",
+      "why": "Desenvolver para os dois sistemas aumenta o alcance, mas também o trabalho e os custos de publicação.",
+      "how": "Marque os sistemas desejados. Se não souber, marque “Não sei”.",
+      "example": "“Android e iPhone, porque nossos clientes usam os dois”."
+     },
+     "options": [
+      {
+       "value": "android",
+       "label": "Android"
+      },
+      {
+       "value": "ios",
+       "label": "iPhone (iOS)"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "app"
+      ]
+     },
+     "group": "Perguntas sobre o aplicativo"
+    },
+    {
+     "id": "app_publicacao",
+     "label": "Aplicativo: ele será publicado nas lojas de aplicativos?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se o aplicativo ficará disponível para qualquer pessoa baixar na Google Play e na App Store ou se será de uso interno.",
+      "why": "A publicação nas lojas exige contas de desenvolvedor, regras de aprovação e materiais de divulgação.",
+      "how": "Escolha a opção mais próxima do que imagina.",
+      "example": "“Publicado nas lojas, para qualquer cliente baixar”."
+     },
+     "options": [
+      {
+       "value": "lojas",
+       "label": "Sim, nas lojas, para o público"
+      },
+      {
+       "value": "interno",
+       "label": "Não, só para uso interno da equipe"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "app"
+      ]
+     }
+    },
+    {
+     "id": "app_recursos",
+     "label": "Aplicativo: ele precisará usar recursos do celular?",
+     "type": "multi",
+     "help": {
+      "meaning": "Alguns aplicativos usam partes do aparelho, como câmera, localização ou notificações.",
+      "why": "Esses recursos exigem permissões especiais e testes em diferentes aparelhos.",
+      "how": "Marque os recursos que imagina usar.",
+      "example": "“Câmera para fotografar comprovantes e notificações de novos pedidos”."
+     },
+     "options": [
+      {
+       "value": "camera",
+       "label": "Câmera"
+      },
+      {
+       "value": "localizacao",
+       "label": "Localização (GPS)"
+      },
+      {
+       "value": "notificacoes",
+       "label": "Notificações no celular"
+      },
+      {
+       "value": "biometria",
+       "label": "Leitura de digital ou rosto"
+      },
+      {
+       "value": "contatos",
+       "label": "Contatos ou agenda do celular"
+      },
+      {
+       "value": "nenhum",
+       "label": "Nenhum"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "app"
+      ]
+     }
+    },
+    {
+     "id": "erp_setores",
+     "label": "Sistema de gestão: quais áreas ele deve atender?",
+     "type": "multi",
+     "help": {
+      "meaning": "São os setores ou departamentos que vão usar o sistema.",
+      "why": "Cada área é um conjunto de funções (módulo). Saber quais áreas entram ajuda a dimensionar o sistema.",
+      "how": "Marque todas as áreas que imagina. Pode marcar “Outra” e explicar abaixo.",
+      "example": "“Financeiro, vendas e estoque”."
+     },
+     "options": [
+      {
+       "value": "financeiro",
+       "label": "Financeiro"
+      },
+      {
+       "value": "vendas",
+       "label": "Vendas"
+      },
+      {
+       "value": "compras",
+       "label": "Compras"
+      },
+      {
+       "value": "estoque",
+       "label": "Estoque"
+      },
+      {
+       "value": "rh",
+       "label": "Recursos humanos"
+      },
+      {
+       "value": "producao",
+       "label": "Produção"
+      },
+      {
+       "value": "fiscal",
+       "label": "Fiscal / notas fiscais"
+      },
+      {
+       "value": "logistica",
+       "label": "Logística / entregas"
+      },
+      {
+       "value": "atendimento",
+       "label": "Atendimento"
+      },
+      {
+       "value": "outro",
+       "label": "Outra"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "erp",
+       "sistema_admin"
+      ]
+     },
+     "group": "Perguntas sobre o sistema de gestão"
+    },
+    {
+     "id": "erp_sistema_atual",
+     "label": "Sistema de gestão: vocês usam algum sistema hoje? Qual?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos saber se já usam algum programa, sistema ou planilha para a gestão.",
+      "why": "Se já existe um sistema, pode ser preciso migrar dados ou integrar com ele. Também ajuda a entender o que não atende.",
+      "how": "Diga o nome do sistema (se souber) e o que funciona ou não funciona nele.",
+      "example": "“Usamos um sistema antigo de estoque e planilhas para o financeiro”."
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "erp",
+       "sistema_admin"
+      ]
+     }
+    },
+    {
+     "id": "erp_nota_fiscal",
+     "label": "Sistema de gestão: será necessário emitir notas fiscais?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se o sistema precisará emitir notas fiscais eletrônicas.",
+      "why": "A emissão de notas depende de regras fiscais, certificado digital e integração com serviços autorizados, o que exige avaliação técnica e do seu contador.",
+      "how": "Responda sim, não ou não sei. Se sim, diga o tipo de nota, se souber.",
+      "example": "“Sim, notas de serviço e de produto”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Que tipo de nota? (opcional)",
+      "help": {
+       "meaning": "Tipo de nota fiscal emitida pela empresa.",
+       "why": "Notas de produto e de serviço seguem regras e sistemas diferentes.",
+       "how": "Se não souber, seu contador pode informar.",
+       "example": "“NF-e (produto) e NFS-e (serviço)”."
+      }
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "erp",
+       "sistema_admin"
+      ]
+     }
+    },
+    {
+     "id": "agenda_o_que",
+     "label": "Agendamento: o que será agendado?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos saber o que as pessoas vão marcar: consultas, serviços, aulas, salas, equipamentos etc.",
+      "why": "Cada tipo de agendamento tem regras próprias, como duração, intervalos e quantidade de profissionais.",
+      "how": "Descreva o que será agendado e, se souber, a duração e quem atende.",
+      "example": "“Consultas de 30 minutos com três dentistas, de segunda a sábado”."
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "agendamento"
+      ]
+     },
+     "group": "Perguntas sobre o agendamento"
+    },
+    {
+     "id": "agenda_quem",
+     "label": "Agendamento: quem fará as marcações?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se o próprio cliente marca o horário ou se a equipe marca por ele.",
+      "why": "Se o cliente agenda sozinho, é preciso uma tela simples e regras para evitar conflitos e faltas.",
+      "how": "Escolha a opção mais próxima.",
+      "example": "“O cliente agenda sozinho e a recepção também pode marcar”."
+     },
+     "options": [
+      {
+       "value": "cliente",
+       "label": "O próprio cliente"
+      },
+      {
+       "value": "equipe",
+       "label": "A nossa equipe"
+      },
+      {
+       "value": "ambos",
+       "label": "Ambos"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "agendamento"
+      ]
+     }
+    },
+    {
+     "id": "agenda_lembretes",
+     "label": "Agendamento: deseja enviar lembretes ou confirmações automáticas?",
+     "type": "choice",
+     "help": {
+      "meaning": "Lembretes são mensagens automáticas enviadas antes do horário marcado.",
+      "why": "Lembretes reduzem faltas, mas dependem de serviços de envio (WhatsApp, e-mail ou SMS), que podem ter custos.",
+      "how": "Responda e, se quiser, diga por qual meio.",
+      "example": "“Sim, pelo WhatsApp, um dia antes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Por qual meio? (opcional)",
+      "help": {
+       "meaning": "Canal de envio dos lembretes.",
+       "why": "Cada canal tem custo e forma de integração diferentes.",
+       "how": "Cite WhatsApp, e-mail, SMS ou outro.",
+       "example": "“WhatsApp e e-mail”."
+      }
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "agendamento"
+      ]
+     }
+    },
+    {
+     "id": "conteudo_frequencia",
+     "label": "Conteúdo: com que frequência pretende publicar novidades?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber de quanto em quanto tempo haverá novos textos, notícias ou materiais.",
+      "why": "Publicações frequentes exigem uma área de administração prática e organização por categorias.",
+      "how": "Escolha a frequência mais provável.",
+      "example": "“Duas notícias por semana”."
+     },
+     "options": [
+      {
+       "value": "diaria",
+       "label": "Diariamente"
+      },
+      {
+       "value": "semanal",
+       "label": "Semanalmente"
+      },
+      {
+       "value": "mensal",
+       "label": "Mensalmente"
+      },
+      {
+       "value": "raro",
+       "label": "Raramente"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "blog",
+       "portal_servicos"
+      ]
+     },
+     "group": "Perguntas sobre o conteúdo"
+    },
+    {
+     "id": "conteudo_quem",
+     "label": "Conteúdo: quem vai escrever e publicar?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos saber quem será responsável por produzir e colocar o conteúdo no ar.",
+      "why": "Se várias pessoas publicam, pode ser preciso controle de revisão e aprovação antes da publicação.",
+      "how": "Diga quem escreve e quem aprova, se houver.",
+      "example": "“Duas pessoas do marketing escrevem e a diretora aprova”."
+     },
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "blog",
+       "portal_servicos"
+      ]
+     }
+    },
+    {
+     "id": "solucao_sugestao",
+     "label": "Gostaria que nossa equipe sugerisse a solução mais adequada?",
+     "type": "choice",
+     "help": {
+      "meaning": "Como você indicou que ainda não sabe qual solução escolher, podemos analisar suas respostas e propor um caminho.",
+      "why": "Assim você não precisa decidir sozinho algo técnico. A sugestão faz parte da conversa e não gera compromisso.",
+      "how": "Responda sim ou não.",
+      "example": "“Sim, quero uma recomendação”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "showIf": {
+      "q": "tipos",
+      "any": [
+       "nao_sei_solucao"
+      ]
+     },
+     "group": "Ajuda para escolher"
+    }
+   ]
+  },
+  {
+   "id": "funcionamento",
+   "title": "Funcionamento e objetivos",
+   "short": "Funcionamento",
+   "intro": "Aqui queremos entender o dia a dia: o que a solução deve fazer, quem vai usar e como as coisas funcionam hoje. Use suas palavras, sem termos técnicos.",
+   "questions": [
+    {
+     "id": "permitir",
+     "label": "O que a solução deverá permitir fazer?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São as ações principais que as pessoas poderão realizar na solução.",
+      "why": "Essa é a base para definirmos as telas e funções e para estimarmos o esforço de desenvolvimento.",
+      "how": "Liste as ações começando com verbos: cadastrar, consultar, pagar, aprovar, enviar…",
+      "example": "“Cadastrar clientes, registrar pedidos, acompanhar entregas e emitir relatórios de vendas”."
+     }
+    },
+    {
+     "id": "atividades",
+     "label": "Quais atividades deseja realizar com ela?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São as tarefas do dia a dia que passarão a ser feitas pela solução.",
+      "why": "Conhecer a rotina mostra a ordem das etapas e quem participa de cada uma.",
+      "how": "Descreva as tarefas como acontecem, passo a passo, se puder.",
+      "example": "“O vendedor faz o pedido, o estoque separa, o financeiro confirma o pagamento e a entrega é agendada”."
+     }
+    },
+    {
+     "id": "quem_utiliza",
+     "label": "Quem utilizará a solução?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São as pessoas que vão acessar e operar a solução.",
+      "why": "Cada tipo de pessoa precisa de telas, permissões e linguagem adequadas.",
+      "how": "Cite os grupos de pessoas e o que cada um fará.",
+      "example": "“Os vendedores registram pedidos; os gerentes acompanham os relatórios”."
+     }
+    },
+    {
+     "id": "publico",
+     "label": "Qual será o público atendido?",
+     "type": "textarea",
+     "help": {
+      "meaning": "É quem será beneficiado pela solução, mesmo que não a utilize diretamente.",
+      "why": "O perfil do público influencia linguagem, design, acessibilidade e canais de comunicação.",
+      "how": "Descreva o público: idade, região, familiaridade com tecnologia ou outras características importantes.",
+      "example": "“Pacientes adultos e idosos da região, muitos com pouca familiaridade com tecnologia”."
+     }
+    },
+    {
+     "id": "perfis_usuarios",
+     "label": "Será utilizada por funcionários, clientes, fornecedores, gestores ou público em geral?",
+     "type": "multi",
+     "help": {
+      "meaning": "Queremos saber quais grupos terão acesso à solução.",
+      "why": "Cada grupo pode precisar de uma área e de permissões diferentes, o que afeta a complexidade do projeto.",
+      "how": "Marque todos os grupos que usarão a solução.",
+      "example": "“Funcionários e clientes”."
+     },
+     "options": [
+      {
+       "value": "funcionarios",
+       "label": "Funcionários"
+      },
+      {
+       "value": "clientes",
+       "label": "Clientes"
+      },
+      {
+       "value": "fornecedores",
+       "label": "Fornecedores"
+      },
+      {
+       "value": "gestores",
+       "label": "Gestores / diretoria"
+      },
+      {
+       "value": "parceiros",
+       "label": "Parceiros ou representantes"
+      },
+      {
+       "value": "publico_geral",
+       "label": "Público em geral"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "como_hoje",
+     "label": "Como essas atividades são realizadas atualmente?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos saber como você resolve isso hoje, mesmo que seja de forma manual.",
+      "why": "Entender o processo atual mostra o que precisa ser mantido, melhorado ou eliminado, e quais dados já existem.",
+      "how": "Conte que ferramentas usa hoje: papel, planilhas, WhatsApp, e-mail, outro sistema…",
+      "example": "“Recebemos pedidos pelo WhatsApp e anotamos em uma planilha compartilhada”."
+     }
+    },
+    {
+     "id": "processo_manual",
+     "label": "Existe algum processo manual que deseja automatizar?",
+     "type": "choice",
+     "help": {
+      "meaning": "Processo manual é qualquer tarefa feita “na mão”, que poderia ser feita automaticamente pela solução.",
+      "why": "Automatizar tarefas manuais costuma trazer o maior ganho de tempo e reduzir erros.",
+      "how": "Responda e, se sim, descreva qual é o processo.",
+      "example": "“Sim, digitamos os mesmos dados em três planilhas diferentes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Qual processo? (opcional)",
+      "help": {
+       "meaning": "Descrição da tarefa manual que deseja eliminar.",
+       "why": "Com a descrição conseguimos avaliar se a automação é viável e o quanto ela simplifica o trabalho.",
+       "how": "Diga o que é feito, por quem e com que frequência.",
+       "example": "“Toda segunda-feira a secretária copia os pedidos do e-mail para a planilha”."
+      }
+     }
+    },
+    {
+     "id": "resultado_ideal",
+     "label": "Qual seria o resultado ideal depois da implantação?",
+     "type": "textarea",
+     "help": {
+      "meaning": "É como você imagina a situação depois que a solução estiver funcionando.",
+      "why": "O resultado ideal nos dá uma forma de medir o sucesso do projeto.",
+      "how": "Pense no “antes e depois”. Se puder, cite números: tempo, quantidade, redução de erros.",
+      "example": "“Responder pedidos em minutos, e não em horas, e acabar com os pedidos perdidos”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "usuarios",
+   "title": "Usuários e acessos",
+   "short": "Usuários",
+   "intro": "Perguntas sobre quantas pessoas vão usar a solução e como será o acesso. Se não souber, marque “Não sei”.",
+   "questions": [
+    {
+     "id": "qtd_usuarios",
+     "label": "Quantas pessoas, aproximadamente, utilizarão a solução?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber aproximadamente quantas pessoas acessarão a solução.",
+      "why": "Essa informação nos ajuda a avaliar a capacidade necessária de servidor, desempenho e custos de infraestrutura.",
+      "how": "Escolha a faixa mais próxima. Se souber um número, escreva no campo de detalhes.",
+      "example": "“Aproximadamente 30 funcionários”."
+     },
+     "options": [
+      {
+       "value": "ate_10",
+       "label": "Até 10"
+      },
+      {
+       "value": "11_50",
+       "label": "De 11 a 50"
+      },
+      {
+       "value": "51_200",
+       "label": "De 51 a 200"
+      },
+      {
+       "value": "201_1000",
+       "label": "De 201 a 1.000"
+      },
+      {
+       "value": "1001_10000",
+       "label": "De 1.001 a 10.000"
+      },
+      {
+       "value": "mais_10000",
+       "label": "Mais de 10.000"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quer informar um número ou explicar? (opcional)",
+      "help": {
+       "meaning": "Espaço para informar números mais precisos ou separar por grupo.",
+       "why": "A quantidade de usuários ao mesmo tempo pesa mais do que o total de cadastros.",
+       "how": "Se puder, separe por tipo de usuário e diga quantos usam ao mesmo tempo.",
+       "example": "“20 funcionários e cerca de 2.000 clientes, com uns 100 acessando ao mesmo tempo”."
+      }
+     }
+    },
+    {
+     "id": "login",
+     "label": "Será necessário criar usuários e senhas?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se as pessoas precisarão entrar com login e senha para usar a solução.",
+      "why": "O login permite personalizar o acesso e proteger informações, mas exige recuperação de senha e cuidados de segurança.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, cada funcionário terá o seu login”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "tipos_usuario",
+     "label": "Haverá diferentes tipos de usuários?",
+     "type": "choice",
+     "help": {
+      "meaning": "Tipos de usuário são grupos com funções diferentes, como administrador, atendente e cliente.",
+      "why": "Cada tipo pode ter telas e permissões próprias, o que muda o tamanho do sistema.",
+      "how": "Responda e, se sim, liste os tipos.",
+      "example": "“Sim: administrador, vendedor e cliente”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais tipos? (opcional)",
+      "help": {
+       "meaning": "Lista dos tipos de usuário que você imagina.",
+       "why": "Com a lista conseguimos planejar as permissões de cada perfil.",
+       "how": "Escreva os tipos separados por vírgula e, se quiser, o que cada um faz.",
+       "example": "“Gerente (vê tudo), vendedor (vê os próprios clientes)”."
+      }
+     }
+    },
+    {
+     "id": "visao_diferente",
+     "label": "Cada usuário poderá visualizar informações diferentes?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se cada pessoa deve ver apenas as informações que lhe dizem respeito.",
+      "why": "Separar a visualização protege dados e exige regras específicas no sistema.",
+      "how": "Responda e, se quiser, dê um exemplo.",
+      "example": "“Sim, cada cliente vê somente os próprios pedidos”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Dê um exemplo (opcional)",
+      "help": {
+       "meaning": "Exemplo de informação que deve ficar visível só para algumas pessoas.",
+       "why": "Exemplos concretos evitam falhas de privacidade no planejamento.",
+       "how": "Diga quem vê o quê.",
+       "example": "“O vendedor vê os próprios clientes; o gerente vê os de toda a equipe”."
+      }
+     }
+    },
+    {
+     "id": "administrador",
+     "label": "Existirá um administrador responsável?",
+     "type": "choice",
+     "help": {
+      "meaning": "Administrador é a pessoa que gerencia a solução: cadastra usuários, altera configurações e acompanha o uso.",
+      "why": "Precisamos prever uma área administrativa e definir quem terá esse nível de acesso.",
+      "how": "Responda e, se souber, diga quem será.",
+      "example": "“Sim, a gerente administrativa”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quem será? (opcional)",
+      "help": {
+       "meaning": "Cargo ou função da pessoa que administrará a solução.",
+       "why": "Saber o perfil do administrador ajuda a definir o quão simples a área administrativa precisa ser.",
+       "how": "Informe o cargo, não é necessário informar dados pessoais.",
+       "example": "“Coordenador de TI” ou “A própria dona da empresa”."
+      }
+     }
+    },
+    {
+     "id": "permissoes",
+     "label": "Será necessário controlar permissões de acesso?",
+     "type": "choice",
+     "help": {
+      "meaning": "Permissões definem o que cada pessoa pode ver, criar, alterar ou excluir.",
+      "why": "Controle de permissões aumenta a segurança e a organização, mas exige planejamento das regras.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, só o financeiro pode aprovar pagamentos”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "acesso_celular",
+     "label": "Os usuários poderão acessar pelo celular?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se as pessoas vão usar a solução pelo celular.",
+      "why": "Se o celular for importante, as telas precisam ser pensadas primeiro para telas pequenas.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, os técnicos usam o celular quando estão em campo”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "acesso_tipo",
+     "label": "O acesso será público ou restrito?",
+     "type": "choice",
+     "help": {
+      "meaning": "Público: qualquer pessoa acessa sem login. Restrito: só pessoas autorizadas, com login.",
+      "why": "A forma de acesso define a segurança necessária e a estrutura das páginas.",
+      "how": "Escolha a opção mais adequada. Muitas soluções têm uma parte pública e outra restrita.",
+      "example": "“Misto: site aberto e área do cliente com login”."
+     },
+     "options": [
+      {
+       "value": "publico",
+       "label": "Público"
+      },
+      {
+       "value": "restrito",
+       "label": "Restrito"
+      },
+      {
+       "value": "misto",
+       "label": "Parte pública e parte restrita"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "funcionalidades",
+   "title": "Funcionalidades",
+   "short": "Funções",
+   "intro": "Marque livremente o que imagina para a solução. Não se preocupe em acertar: depois avaliamos juntos o que é essencial.",
+   "questions": [
+    {
+     "id": "funcionalidades",
+     "label": "Quais funcionalidades você imagina para a solução?",
+     "type": "multi",
+     "help": {
+      "meaning": "Funcionalidades são os recursos que a solução oferecerá.",
+      "why": "A lista de funcionalidades é uma das principais bases para estimar o prazo e o investimento.",
+      "how": "Marque quantas quiser. Cada item tem uma explicação no ícone (?). Marcar não significa compromisso: tudo será avaliado com você.",
+      "example": "Um sistema de clínica poderia marcar “Cadastro de pessoas”, “Agendamentos” e “Integração com WhatsApp”."
+     },
+     "options": [
+      {
+       "value": "cad_pessoas",
+       "label": "Cadastro de pessoas",
+       "help": {
+        "meaning": "Registrar dados de pessoas, como clientes, alunos ou pacientes.",
+        "example": "Ficha com nome, telefone e endereço do paciente."
+       }
+      },
+      {
+       "value": "cad_empresas",
+       "label": "Cadastro de empresas",
+       "help": {
+        "meaning": "Registrar dados de empresas, como clientes corporativos ou parceiros.",
+        "example": "Cadastro de empresas clientes com CNPJ e contatos."
+       }
+      },
+      {
+       "value": "cad_produtos",
+       "label": "Cadastro de produtos",
+       "help": {
+        "meaning": "Registrar produtos com fotos, preços e características.",
+        "example": "Cadastro de camisetas com tamanho, cor e preço."
+       }
+      },
+      {
+       "value": "cad_servicos",
+       "label": "Cadastro de serviços",
+       "help": {
+        "meaning": "Registrar os serviços oferecidos, com descrição e valores.",
+        "example": "Lista de serviços de um salão com duração e preço."
+       }
+      },
+      {
+       "value": "financeiro",
+       "label": "Controle financeiro",
+       "help": {
+        "meaning": "Controlar contas a pagar, a receber e o fluxo de caixa.",
+        "example": "Ver quanto entra e sai no mês."
+       }
+      },
+      {
+       "value": "estoque",
+       "label": "Controle de estoque",
+       "help": {
+        "meaning": "Saber quanto há de cada produto e registrar entradas e saídas.",
+        "example": "Aviso quando um produto estiver acabando."
+       }
+      },
+      {
+       "value": "vendas",
+       "label": "Gestão de vendas",
+       "help": {
+        "meaning": "Registrar e acompanhar vendas, orçamentos e pedidos.",
+        "example": "Pedido criado pelo vendedor e acompanhado até a entrega."
+       }
+      },
+      {
+       "value": "clientes",
+       "label": "Gestão de clientes",
+       "help": {
+        "meaning": "Acompanhar o relacionamento com clientes (histórico, contatos, oportunidades).",
+        "example": "Ver todas as compras e conversas com um cliente."
+       }
+      },
+      {
+       "value": "funcionarios",
+       "label": "Gestão de funcionários",
+       "help": {
+        "meaning": "Organizar informações da equipe, escalas ou tarefas.",
+        "example": "Escala de plantões dos técnicos."
+       }
+      },
+      {
+       "value": "agendamentos",
+       "label": "Agendamentos",
+       "help": {
+        "meaning": "Marcar horários, reservas ou compromissos.",
+        "example": "Cliente escolhe o horário disponível no calendário."
+       }
+      },
+      {
+       "value": "relatorios",
+       "label": "Relatórios",
+       "help": {
+        "meaning": "Gerar listas e resumos das informações, para consulta ou impressão.",
+        "example": "Relatório de vendas por vendedor no mês."
+       }
+      },
+      {
+       "value": "graficos",
+       "label": "Gráficos e indicadores",
+       "help": {
+        "meaning": "Mostrar números importantes em gráficos e painéis.",
+        "example": "Gráfico de faturamento dos últimos 12 meses."
+       }
+      },
+      {
+       "value": "documentos",
+       "label": "Emissão de documentos",
+       "help": {
+        "meaning": "Gerar documentos como recibos, declarações e certificados.",
+        "example": "Emitir certificado de conclusão de curso em PDF."
+       }
+      },
+      {
+       "value": "contratos",
+       "label": "Geração de contratos",
+       "help": {
+        "meaning": "Montar contratos automaticamente com os dados já cadastrados.",
+        "example": "Contrato preenchido com os dados do cliente e do serviço."
+       }
+      },
+      {
+       "value": "arquivos",
+       "label": "Upload e download de arquivos",
+       "help": {
+        "meaning": "Enviar e baixar arquivos pela solução.",
+        "example": "Cliente envia documentos; a empresa envia o laudo."
+       }
+      },
+      {
+       "value": "assinatura",
+       "label": "Assinatura eletrônica",
+       "help": {
+        "meaning": "Permitir que documentos sejam assinados digitalmente, sem papel.",
+        "example": "Cliente assina o contrato pelo celular."
+       }
+      },
+      {
+       "value": "notificacoes",
+       "label": "Notificações",
+       "help": {
+        "meaning": "Avisar as pessoas sobre acontecimentos importantes.",
+        "example": "Aviso de que o pedido saiu para entrega."
+       }
+      },
+      {
+       "value": "comunicacao_interna",
+       "label": "Comunicação interna",
+       "help": {
+        "meaning": "Recados, comunicados e mensagens entre a equipe.",
+        "example": "Mural de avisos para os funcionários."
+       }
+      },
+      {
+       "value": "chat",
+       "label": "Chat ou atendimento",
+       "help": {
+        "meaning": "Conversa em tempo real com clientes ou usuários.",
+        "example": "Janela de atendimento no canto do site."
+       }
+      },
+      {
+       "value": "pagamentos",
+       "label": "Pagamentos online",
+       "help": {
+        "meaning": "Receber pagamentos pela própria solução.",
+        "example": "Pagamento da mensalidade por Pix ou cartão."
+       }
+      },
+      {
+       "value": "whatsapp",
+       "label": "Integração com WhatsApp",
+       "help": {
+        "meaning": "Enviar ou receber mensagens de WhatsApp pela solução.",
+        "example": "Confirmação de agendamento enviada pelo WhatsApp."
+       }
+      },
+      {
+       "value": "email",
+       "label": "Integração com e-mail",
+       "help": {
+        "meaning": "Enviar e-mails automáticos ou integrar com a caixa de e-mail.",
+        "example": "E-mail de boas-vindas após o cadastro."
+       }
+      },
+      {
+       "value": "sistemas_externos",
+       "label": "Integração com sistemas externos",
+       "help": {
+        "meaning": "Trocar informações com outros sistemas que você já usa.",
+        "example": "Enviar vendas para o sistema da contabilidade."
+       }
+      },
+      {
+       "value": "ia",
+       "label": "Inteligência artificial",
+       "help": {
+        "meaning": "Recursos de IA para responder, resumir, classificar ou sugerir.",
+        "example": "Resumo automático das reclamações do mês."
+       }
+      },
+      {
+       "value": "busca",
+       "label": "Busca e filtros",
+       "help": {
+        "meaning": "Encontrar informações rapidamente por palavras e filtros.",
+        "example": "Buscar clientes por cidade e data da última compra."
+       }
+      },
+      {
+       "value": "historico",
+       "label": "Histórico de operações",
+       "help": {
+        "meaning": "Registrar quem fez o quê e quando.",
+        "example": "Ver quem alterou o preço de um produto."
+       }
+      },
+      {
+       "value": "aprovacoes",
+       "label": "Aprovação de solicitações",
+       "help": {
+        "meaning": "Fluxo em que uma solicitação precisa ser aprovada por alguém.",
+        "example": "Pedido de compra aprovado pelo gerente."
+       }
+      },
+      {
+       "value": "painel_admin",
+       "label": "Painel administrativo",
+       "help": {
+        "meaning": "Área para administrar usuários, conteúdos e configurações.",
+        "example": "Tela onde o administrador cria logins e altera textos."
+       }
+      },
+      {
+       "value": "outros",
+       "label": "Outros",
+       "help": {
+        "meaning": "Uma funcionalidade que não está na lista. Descreva-a no campo abaixo.",
+        "example": "Leitura de código de barras."
+       }
+      }
+     ]
+    },
+    {
+     "id": "funcionalidades_outras",
+     "label": "Há funcionalidades que não estão na lista?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço para descrever recursos que não aparecem nas opções acima.",
+      "why": "Nenhuma lista cobre tudo. Detalhes específicos do seu negócio costumam ser os mais importantes.",
+      "how": "Descreva cada funcionalidade em uma linha.",
+      "example": "“Leitura de código de barras para dar baixa no estoque”."
+     }
+    },
+    {
+     "id": "funcionalidades_prioridade",
+     "label": "Quais funcionalidades são mais importantes para começar?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos saber o que é indispensável e o que pode ficar para depois.",
+      "why": "Com prioridades definidas, é possível começar por uma primeira versão menor e entregar valor mais cedo.",
+      "how": "Cite as três ou quatro funcionalidades sem as quais a solução não faz sentido.",
+      "example": "“Primeiro, agendamento e lembretes; relatórios podem vir depois”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "title": "Design e identidade visual",
+   "short": "Design",
+   "intro": "Perguntas sobre a aparência da solução e os materiais que você já tem.",
+   "questions": [
+    {
+     "id": "logotipo",
+     "label": "Já possui logotipo?",
+     "type": "choice",
+     "help": {
+      "meaning": "Logotipo é o símbolo ou desenho que representa sua marca.",
+      "why": "O logotipo é a base das cores e do estilo das telas. Se não houver, pode ser preciso criá-lo.",
+      "how": "Escolha a opção. Se tiver o arquivo, você pode anexá-lo na etapa de arquivos.",
+      "example": "“Sim, temos o logotipo em arquivo de alta qualidade”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "em_criacao",
+       "label": "Está sendo criado"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "identidade",
+     "label": "Possui identidade visual?",
+     "type": "choice",
+     "help": {
+      "meaning": "Identidade visual é o conjunto de regras da marca: cores, fontes, uso do logotipo e estilo das imagens. Às vezes vem em um “manual da marca”.",
+      "why": "Com uma identidade definida, o design segue um padrão e o trabalho fica mais rápido.",
+      "how": "Escolha a opção mais próxima da sua situação.",
+      "example": "“Temos um manual com cores e fontes”."
+     },
+     "options": [
+      {
+       "value": "completa",
+       "label": "Sim, completa (manual da marca)"
+      },
+      {
+       "value": "parcial",
+       "label": "Parcial (só cores ou só logotipo)"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "cores",
+     "label": "Existem cores preferidas?",
+     "type": "text",
+     "help": {
+      "meaning": "São as cores que você gostaria que aparecessem na solução.",
+      "why": "Cores transmitem sensações e reforçam a marca. Saber suas preferências evita retrabalho.",
+      "how": "Cite as cores pelo nome ou pelo código, se tiver. Pode citar também cores que não quer.",
+      "example": "“Azul-marinho e laranja; evitar vermelho”."
+     },
+     "maxlength": 200
+    },
+    {
+     "id": "visual_referencia",
+     "label": "Existe algum site ou aplicativo cujo visual gostaria de usar como referência?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Queremos conhecer soluções cuja aparência você admira.",
+      "why": "Referências visuais ajudam a entender seu gosto antes de desenharmos as telas.",
+      "how": "Cole links ou nomes e diga o que gosta em cada um (cores, organização, simplicidade).",
+      "example": "“O site de um banco digital: limpo e com letras grandes”."
+     }
+    },
+    {
+     "id": "estilo",
+     "label": "Que estilo prefere?",
+     "type": "multi",
+     "help": {
+      "meaning": "Estilo é a sensação geral que o visual transmite.",
+      "why": "O estilo orienta a escolha de cores, fontes, imagens e espaçamentos.",
+      "how": "Marque um ou mais estilos. Se for outro, explique no campo abaixo.",
+      "example": "“Moderno e minimalista”."
+     },
+     "options": [
+      {
+       "value": "moderno",
+       "label": "Moderno",
+       "help": {
+        "meaning": "Visual atual, com elementos limpos e recursos de interação.",
+        "example": "Botões arredondados e animações suaves."
+       }
+      },
+      {
+       "value": "institucional",
+       "label": "Institucional",
+       "help": {
+        "meaning": "Visual sóbrio e confiável, comum em empresas e órgãos.",
+        "example": "Site de escritório de advocacia."
+       }
+      },
+      {
+       "value": "minimalista",
+       "label": "Minimalista",
+       "help": {
+        "meaning": "Poucos elementos, muito espaço livre e foco no essencial.",
+        "example": "Página com fundo branco e poucos textos."
+       }
+      },
+      {
+       "value": "tecnologico",
+       "label": "Tecnológico",
+       "help": {
+        "meaning": "Visual inovador, geralmente com tons escuros, gradientes e ícones.",
+        "example": "Site de empresa de software."
+       }
+      },
+      {
+       "value": "outro",
+       "label": "Outro",
+       "help": {
+        "meaning": "Um estilo diferente dos citados. Descreva abaixo.",
+        "example": "Rústico, infantil, luxuoso…"
+       }
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei",
+       "help": {
+        "meaning": "Você prefere que nossa equipe sugira o estilo.",
+        "example": ""
+       }
+      }
+     ],
+     "detail": {
+      "label": "Quer descrever o estilo? (opcional)",
+      "help": {
+       "meaning": "Espaço para descrever o estilo com suas palavras.",
+       "why": "Palavras como “alegre”, “sério” ou “sofisticado” nos ajudam a acertar o tom.",
+       "how": "Use adjetivos ou compare com algo que você conhece.",
+       "example": "“Alegre e colorido, voltado para o público infantil”."
+      }
+     }
+    },
+    {
+     "id": "materiais",
+     "label": "Já possui textos, imagens e materiais?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se o conteúdo (textos, fotos, vídeos, documentos) já está pronto.",
+      "why": "A falta de conteúdo é uma das principais causas de atraso. Se for preciso produzir, isso entra no planejamento.",
+      "how": "Escolha a opção e, se quiser, diga o que falta.",
+      "example": "“Temos fotos dos produtos, mas faltam os textos”."
+     },
+     "options": [
+      {
+       "value": "todos",
+       "label": "Sim, tenho quase tudo"
+      },
+      {
+       "value": "parcial",
+       "label": "Tenho uma parte"
+      },
+      {
+       "value": "nao",
+       "label": "Não tenho"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "O que já existe ou o que falta? (opcional)",
+      "help": {
+       "meaning": "Espaço para listar o conteúdo existente e o que precisa ser produzido.",
+       "why": "Ajuda a prever se será preciso redação, fotografia ou banco de imagens.",
+       "how": "Liste em poucas palavras.",
+       "example": "“Temos o catálogo em PDF; faltam fotos da equipe”."
+      }
+     }
+    },
+    {
+     "id": "ajuda_identidade",
+     "label": "Precisa de ajuda na criação da identidade visual?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se você gostaria que a criação ou atualização da marca fizesse parte do trabalho.",
+      "why": "A criação de identidade visual é uma etapa à parte, com prazo e investimento próprios.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, precisamos de um logotipo novo e de uma paleta de cores”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estrutura",
+   "title": "Estrutura e conteúdo",
+   "short": "Estrutura",
+   "intro": "Como você indicou um site, portal ou plataforma (ou ainda não definiu o tipo), queremos entender quais páginas e áreas devem existir.",
+   "showIf": {
+    "q": "tipos",
+    "any": [
+     "site",
+     "blog",
+     "loja",
+     "plataforma",
+     "area_cliente",
+     "portal_servicos",
+     "intranet",
+     "outro",
+     "nao_sei_solucao"
+    ],
+    "orEmpty": true
+   },
+   "questions": [
+    {
+     "id": "paginas",
+     "label": "Quais páginas ou áreas deverão existir?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São as seções da solução, como se fossem os capítulos de um livro.",
+      "why": "A lista de páginas define o tamanho do projeto e a forma de navegação.",
+      "how": "Liste as páginas que imagina, uma por linha. Não precisa ser definitivo.",
+      "example": "“Início, Quem somos, Serviços, Blog, Contato, Área do cliente”."
+     }
+    },
+    {
+     "id": "pg_inicial",
+     "label": "Terá página inicial?",
+     "type": "choice",
+     "help": {
+      "meaning": "Página inicial é a primeira página que o visitante vê ao acessar o endereço.",
+      "why": "Ela apresenta o que é mais importante e direciona o visitante.",
+      "how": "Responda sim, não ou não sei. Quase todos os sites têm uma.",
+      "example": "“Sim, com destaque para nossos serviços e um botão de contato”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "pg_institucional",
+     "label": "Terá página institucional?",
+     "type": "choice",
+     "help": {
+      "meaning": "Página institucional é a que apresenta quem é a empresa ou organização: história, missão, equipe.",
+      "why": "Transmite confiança aos visitantes, principalmente aos novos clientes.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, uma página ‘Quem somos’ com fotos da equipe”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "pg_servicos",
+     "label": "Terá página de serviços?",
+     "type": "choice",
+     "help": {
+      "meaning": "É a página que descreve os serviços ou produtos oferecidos.",
+      "why": "Pode ser uma página única ou uma página para cada serviço, o que muda a quantidade de conteúdo.",
+      "how": "Responda e, se souber, diga quantos serviços serão apresentados.",
+      "example": "“Sim, com seis serviços, cada um com sua página”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quantos serviços, aproximadamente? (opcional)",
+      "help": {
+       "meaning": "Número aproximado de serviços ou produtos a apresentar.",
+       "why": "Ajuda a dimensionar a estrutura e o conteúdo necessários.",
+       "how": "Escreva um número ou uma lista curta.",
+       "example": "“Cerca de 8 serviços”."
+      }
+     }
+    },
+    {
+     "id": "pg_noticias",
+     "label": "Terá área de notícias?",
+     "type": "choice",
+     "help": {
+      "meaning": "É uma seção para publicar notícias, artigos ou novidades.",
+      "why": "Exige uma forma prática de publicar e organizar o conteúdo.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, para divulgar eventos e novidades”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "pg_clientes",
+     "label": "Terá área de clientes?",
+     "type": "choice",
+     "help": {
+      "meaning": "É uma área com login onde o cliente acessa informações exclusivas.",
+      "why": "Áreas restritas exigem cadastro, segurança e regras de acesso.",
+      "how": "Responda e, se quiser, diga o que o cliente verá.",
+      "example": "“Sim, para baixar boletos e relatórios”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "O que o cliente verá nessa área? (opcional)",
+      "help": {
+       "meaning": "Informações ou serviços disponíveis na área do cliente.",
+       "why": "Define as telas e os dados que precisam ser protegidos.",
+       "how": "Liste os itens principais.",
+       "example": "“Pedidos, notas fiscais e suporte”."
+      }
+     }
+    },
+    {
+     "id": "pg_admin",
+     "label": "Terá área administrativa?",
+     "type": "choice",
+     "help": {
+      "meaning": "É a área onde sua equipe gerencia conteúdo, usuários e informações.",
+      "why": "Permite que vocês atualizem a solução sem depender de programadores.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, para atualizar textos e fotos”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "formularios",
+     "label": "Terá formulários?",
+     "type": "choice",
+     "help": {
+      "meaning": "Formulários são campos que o visitante preenche para enviar informações (contato, inscrição, orçamento).",
+      "why": "Cada formulário precisa de validação, destino das respostas e cuidados com dados pessoais.",
+      "how": "Responda e, se sim, diga quais formulários.",
+      "example": "“Sim: contato, trabalhe conosco e solicitação de orçamento”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais formulários? (opcional)",
+      "help": {
+       "meaning": "Lista dos formulários desejados.",
+       "why": "Cada formulário tem campos e destinos próprios.",
+       "how": "Escreva o nome de cada formulário.",
+       "example": "“Contato e inscrição em eventos”."
+      }
+     }
+    },
+    {
+     "id": "documentos_download",
+     "label": "Terá documentos para consulta ou download?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se haverá arquivos disponíveis para as pessoas lerem ou baixarem.",
+      "why": "Arquivos exigem organização, busca e, às vezes, controle de quem pode acessá-los.",
+      "how": "Responda e, se sim, diga que tipo de documento.",
+      "example": "“Sim, editais, formulários e relatórios em PDF”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Que tipo de documento? (opcional)",
+      "help": {
+       "meaning": "Tipos de arquivos que serão disponibilizados.",
+       "why": "Saber o tipo e a quantidade ajuda a planejar a organização.",
+       "how": "Cite os tipos e, se souber, a quantidade.",
+       "example": "“Cerca de 200 PDFs de editais”."
+      }
+     }
+    },
+    {
+     "id": "conteudo_usuarios",
+     "label": "Terá conteúdo atualizado pelos próprios usuários?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se os usuários poderão publicar ou alterar conteúdo (comentários, anúncios, perfis, avaliações).",
+      "why": "Conteúdo de usuários exige moderação, regras e cuidados de segurança.",
+      "how": "Responda e, se quiser, explique o que eles poderão publicar.",
+      "example": "“Sim, os associados atualizam o próprio perfil e publicam anúncios”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "O que os usuários poderão publicar? (opcional)",
+      "help": {
+       "meaning": "Tipos de conteúdo que os usuários criarão.",
+       "why": "Cada tipo pode exigir moderação diferente.",
+       "how": "Liste os tipos de conteúdo.",
+       "example": "“Fotos, comentários e avaliações”."
+      }
+     }
+    },
+    {
+     "id": "outras_areas",
+     "label": "Deseja descrever outras páginas ou áreas?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço para páginas ou áreas que não foram citadas acima.",
+      "why": "Áreas especiais podem exigir desenvolvimento próprio.",
+      "how": "Descreva cada área e para que ela serve.",
+      "example": "“Página de vagas de emprego com envio de currículo”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dispositivos",
+   "title": "Dispositivos e acesso",
+   "short": "Dispositivos",
+   "intro": "Onde e como as pessoas vão usar a solução.",
+   "questions": [
+    {
+     "id": "disp_computador",
+     "label": "A solução deverá funcionar em computadores?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução será usada em computadores de mesa ou notebooks.",
+      "why": "Telas grandes permitem mostrar mais informações ao mesmo tempo, o que muda o desenho das telas.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, a equipe do escritório usa computador”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "disp_celular",
+     "label": "A solução deverá funcionar em celulares?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução será usada em celulares.",
+      "why": "Hoje a maioria dos acessos vem do celular. Se for o caso, as telas serão pensadas primeiro para ele.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, os clientes vão acessar pelo celular”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "disp_tablet",
+     "label": "A solução deverá funcionar em tablets?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução será usada em tablets.",
+      "why": "Tablets são comuns em balcões, restaurantes e atendimentos em campo e podem exigir ajustes específicos.",
+      "how": "Responda sim, não ou não sei.",
+      "example": "“Sim, os garçons usam tablets para anotar pedidos”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "app_ou_responsivo",
+     "label": "Será necessário um aplicativo instalado ou um site responsivo será suficiente?",
+     "type": "choice",
+     "help": {
+      "meaning": "Site responsivo é um site que se adapta à tela do celular e é aberto pelo navegador. Aplicativo é instalado pela loja de aplicativos.",
+      "why": "Aplicativos permitem recursos como notificações e uso de câmera, mas costumam ter custo maior. Muitas vezes um site responsivo resolve.",
+      "how": "Escolha a opção. Se não souber, marque “Não sei” e nós recomendamos.",
+      "example": "“Site responsivo é suficiente”."
+     },
+     "options": [
+      {
+       "value": "app",
+       "label": "Aplicativo instalado"
+      },
+      {
+       "value": "responsivo",
+       "label": "Site responsivo é suficiente"
+      },
+      {
+       "value": "ambos",
+       "label": "Os dois"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "offline",
+     "label": "Será necessário funcionar sem conexão com a internet?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se as pessoas precisarão usar a solução em locais sem internet.",
+      "why": "Funcionar sem internet exige guardar dados no aparelho e sincronizar depois, o que aumenta bastante a complexidade.",
+      "how": "Responda e, se sim, diga em quais situações.",
+      "example": "“Sim, os técnicos visitam áreas rurais sem sinal”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Em quais situações? (opcional)",
+      "help": {
+       "meaning": "Situações em que não haverá internet.",
+       "why": "Ajuda a definir o que precisa funcionar sem conexão e o que pode esperar.",
+       "how": "Descreva o local e o que será feito ali.",
+       "example": "“Preencher vistorias em campo e enviar ao voltar para a cidade”."
+      }
+     }
+    },
+    {
+     "id": "multiplas_unidades",
+     "label": "Haverá usuários em diferentes cidades ou unidades?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução será usada em mais de um local, filial ou cidade.",
+      "why": "Várias unidades podem exigir separação de informações, relatórios por unidade e controle de acesso.",
+      "how": "Responda e, se sim, diga quantas unidades.",
+      "example": "“Sim, três lojas em cidades diferentes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quantas e onde? (opcional)",
+      "help": {
+       "meaning": "Número e localização das unidades.",
+       "why": "Ajuda a planejar a organização das informações por unidade.",
+       "how": "Informe quantidade e cidades, se quiser.",
+       "example": "“4 unidades no estado do Rio de Janeiro”."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "title": "Dados, armazenamento e integrações",
+   "short": "Dados",
+   "intro": "Perguntas sobre as informações que a solução vai guardar e os sistemas com que ela vai conversar.",
+   "questions": [
+    {
+     "id": "armazenar",
+     "label": "Será necessário armazenar informações?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução precisará guardar dados, como cadastros, pedidos ou documentos.",
+      "why": "Guardar informações exige banco de dados, cópias de segurança e cuidados com privacidade.",
+      "how": "Responda sim, não ou não sei. A maioria dos sistemas armazena informações.",
+      "example": "“Sim, os cadastros e o histórico de atendimentos”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "quais_dados",
+     "label": "Quais informações serão armazenadas?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São os tipos de dados que a solução vai guardar.",
+      "why": "Saber os dados ajuda a planejar o banco de dados e identificar dados pessoais ou sensíveis, que têm regras especiais pela LGPD.",
+      "how": "Liste os tipos de informação. Não envie dados reais aqui, apenas descreva.",
+      "example": "“Nome e telefone dos clientes, pedidos, pagamentos e fotos dos produtos”."
+     }
+    },
+    {
+     "id": "planilhas_existentes",
+     "label": "Já existem planilhas ou bancos de dados?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se as informações já estão guardadas em algum lugar.",
+      "why": "Dados existentes podem ser aproveitados, evitando digitação de tudo novamente.",
+      "how": "Responda e, se sim, diga onde estão.",
+      "example": "“Sim, uma planilha com 3.000 clientes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Onde estão os dados? (opcional)",
+      "help": {
+       "meaning": "Local ou ferramenta onde os dados estão hoje.",
+       "why": "Cada origem exige uma forma diferente de leitura.",
+       "how": "Cite o tipo (planilha, sistema, papel) e o volume aproximado.",
+       "example": "“Planilhas no computador e um sistema antigo”."
+      }
+     }
+    },
+    {
+     "id": "importar",
+     "label": "Será necessário importar informações existentes?",
+     "type": "choice",
+     "help": {
+      "meaning": "Importar é levar os dados que você já tem para a nova solução.",
+      "why": "A importação exige organização e conferência dos dados, e pode ser uma etapa importante do projeto.",
+      "how": "Responda e, se sim, diga o volume aproximado.",
+      "example": "“Sim, cerca de 10 anos de histórico de vendas”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Volume aproximado (opcional)",
+      "help": {
+       "meaning": "Quantidade aproximada de registros a importar.",
+       "why": "O volume influencia o tempo e o método de importação.",
+       "how": "Use números aproximados.",
+       "example": "“5.000 clientes e 20.000 pedidos”."
+      }
+     }
+    },
+    {
+     "id": "integrar",
+     "label": "Será necessário integrar com algum sistema?",
+     "type": "choice",
+     "help": {
+      "meaning": "Integrar significa fazer a nova solução trocar informações automaticamente com outros sistemas.",
+      "why": "Integrações dependem do outro sistema permitir a conexão e costumam exigir avaliação técnica específica.",
+      "how": "Responda sim, não ou não sei. Se sim, liste os sistemas na próxima pergunta.",
+      "example": "“Sim, com o sistema da contabilidade”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "sistemas_integrar",
+     "label": "Quais sistemas ou serviços deverão ser conectados?",
+     "type": "textarea",
+     "help": {
+      "meaning": "São os sistemas, aplicativos ou serviços com os quais a solução deve conversar.",
+      "why": "Cada integração tem regras próprias; com os nomes, conseguimos verificar a viabilidade.",
+      "how": "Liste os sistemas pelo nome e diga que informação deve ir e voltar.",
+      "example": "“Sistema de notas fiscais, plataforma de pagamento e Google Agenda”."
+     }
+    },
+    {
+     "id": "backup",
+     "label": "Será necessário fazer cópias de segurança?",
+     "type": "choice",
+     "help": {
+      "meaning": "Cópia de segurança (backup) é uma cópia dos dados guardada para recuperação em caso de problemas.",
+      "why": "Backups protegem contra perda de informações por falhas, erros ou ataques.",
+      "how": "Responda sim, não ou não sei. Recomendamos sempre ter backup.",
+      "example": "“Sim, diariamente”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    },
+    {
+     "id": "seguranca",
+     "label": "Existem requisitos especiais de segurança ou privacidade?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se há regras específicas de proteção de dados, como dados de saúde, financeiros, de crianças ou exigências de auditoria.",
+      "why": "Dados sensíveis e exigências legais aumentam os cuidados técnicos e precisam ser previstos desde o início.",
+      "how": "Responda e, se sim, descreva as exigências.",
+      "example": "“Sim, guardamos prontuários de pacientes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais requisitos? (opcional)",
+      "help": {
+       "meaning": "Descrição das exigências de segurança ou privacidade.",
+       "why": "Permite avaliar medidas como criptografia, registros de acesso e controle de permissões.",
+       "how": "Descreva as regras ou cite normas que sua empresa precisa seguir.",
+       "example": "“Somente médicos podem ver prontuários; precisamos registrar cada acesso”."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "automacoes",
+   "title": "Automações e inteligência artificial",
+   "short": "Automações",
+   "intro": "Tarefas que podem acontecer sozinhas e possíveis usos de inteligência artificial.",
+   "questions": [
+    {
+     "id": "tarefas_repetitivas",
+     "label": "Existem tarefas repetitivas que gostaria de automatizar?",
+     "type": "choice",
+     "help": {
+      "meaning": "Tarefas repetitivas são aquelas feitas sempre do mesmo jeito, várias vezes.",
+      "why": "São as melhores candidatas à automação, liberando tempo da equipe.",
+      "how": "Responda e, se sim, descreva as tarefas.",
+      "example": "“Sim, copiar dados de e-mails para planilhas todos os dias”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais tarefas? (opcional)",
+      "help": {
+       "meaning": "Lista das tarefas repetitivas.",
+       "why": "Com a lista, avaliamos o ganho e a viabilidade de cada automação.",
+       "how": "Diga a tarefa e com que frequência ela acontece.",
+       "example": "“Enviar cobranças toda semana”."
+      }
+     }
+    },
+    {
+     "id": "mensagens_auto",
+     "label": "Deseja que o sistema envie mensagens automaticamente?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução deve enviar avisos sozinha, por e-mail, WhatsApp ou SMS.",
+      "why": "Mensagens automáticas melhoram a comunicação, mas dependem de serviços de envio, que podem ter custos e regras.",
+      "how": "Responda e, se sim, diga quais mensagens e por qual canal.",
+      "example": "“Sim, lembrete de vencimento pelo WhatsApp”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais mensagens e por qual canal? (opcional)",
+      "help": {
+       "meaning": "Tipos de mensagens automáticas e canais de envio.",
+       "why": "Cada canal tem forma de integração e custos diferentes.",
+       "how": "Liste a mensagem e o canal.",
+       "example": "“Confirmação de pedido por e-mail; aviso de entrega por WhatsApp”."
+      }
+     }
+    },
+    {
+     "id": "documentos_auto",
+     "label": "Deseja gerar documentos automaticamente?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução deve criar documentos sozinha, como contratos, recibos, propostas ou relatórios.",
+      "why": "Gerar documentos automaticamente economiza tempo e evita erros de digitação.",
+      "how": "Responda e, se sim, diga quais documentos.",
+      "example": "“Sim, recibos e contratos com os dados do cliente”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais documentos? (opcional)",
+      "help": {
+       "meaning": "Lista dos documentos a gerar.",
+       "why": "Cada documento precisa de um modelo e das informações que o preenchem.",
+       "how": "Cite os documentos. Se tiver modelos, anexe na etapa de arquivos.",
+       "example": "“Proposta comercial e ordem de serviço”."
+      }
+     }
+    },
+    {
+     "id": "usar_ia",
+     "label": "Deseja utilizar inteligência artificial?",
+     "type": "choice",
+     "help": {
+      "meaning": "Inteligência artificial (IA) permite que a solução entenda textos, responda perguntas, resuma documentos ou faça sugestões.",
+      "why": "A IA pode trazer muito valor, mas tem custos de uso, limites e exige avaliação cuidadosa de cada caso.",
+      "how": "Responda e, se sim, diga para que imagina usar.",
+      "example": "“Sim, para resumir os atendimentos do dia”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Para que você imagina usar a IA? (opcional)",
+      "help": {
+       "meaning": "Descrição de como a IA seria usada.",
+       "why": "Com o uso descrito, avaliamos se a IA é a melhor abordagem e quais os cuidados necessários.",
+       "how": "Descreva a tarefa que a IA faria.",
+       "example": "“Ler currículos e sugerir os candidatos mais adequados à vaga”."
+      }
+     }
+    },
+    {
+     "id": "assistente_virtual",
+     "label": "Gostaria de um assistente virtual?",
+     "type": "choice",
+     "help": {
+      "meaning": "Assistente virtual é um atendente automático (chatbot) que conversa com as pessoas e responde dúvidas.",
+      "why": "Pode atender a qualquer hora, mas precisa de informações organizadas e de um plano para os casos que ele não resolve.",
+      "how": "Responda e, se sim, diga quem ele atenderia e sobre o quê.",
+      "example": "“Sim, para responder dúvidas de clientes no site e no WhatsApp”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quem ele atenderia e sobre o quê? (opcional)",
+      "help": {
+       "meaning": "Público e assuntos do assistente virtual.",
+       "why": "Define as fontes de informação e os limites do assistente.",
+       "how": "Descreva o público e as perguntas mais comuns.",
+       "example": "“Clientes, sobre horários, preços e status do pedido”."
+      }
+     }
+    },
+    {
+     "id": "relatorios_auto",
+     "label": "Deseja analisar informações e produzir relatórios automaticamente?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se a solução deve juntar dados e gerar relatórios ou análises sem trabalho manual.",
+      "why": "Relatórios automáticos ajudam na tomada de decisão e exigem que os dados estejam bem organizados.",
+      "how": "Responda e, se sim, diga quais relatórios e com que frequência.",
+      "example": "“Sim, um resumo de vendas toda segunda-feira por e-mail”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais relatórios? (opcional)",
+      "help": {
+       "meaning": "Relatórios ou análises desejados.",
+       "why": "Cada relatório depende de quais dados são registrados.",
+       "how": "Diga o relatório, para quem e a frequência.",
+       "example": "“Inadimplência mensal para a diretoria”."
+      }
+     }
+    },
+    {
+     "id": "processo_descricao",
+     "label": "Existe algum processo que gostaria de descrever?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço livre para contar, passo a passo, um processo que a solução deve atender ou automatizar.",
+      "why": "Uma descrição passo a passo revela detalhes importantes que perguntas fechadas não captam.",
+      "how": "Conte como se explicasse para um novo funcionário: quem faz, o que faz e em que ordem.",
+      "example": "“1) O cliente pede orçamento; 2) o técnico visita; 3) enviamos a proposta; 4) o cliente aprova e agendamos o serviço”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "prazos",
+   "title": "Prazos e investimento",
+   "short": "Prazos",
+   "intro": "Estas informações ajudam a montar uma proposta compatível. Nenhuma delas é obrigatória.",
+   "questions": [
+    {
+     "id": "data_desejada",
+     "label": "Existe uma data desejada para conclusão?",
+     "type": "date",
+     "help": {
+      "meaning": "É a data em que você gostaria de ter a solução funcionando.",
+      "why": "Ajuda a planejar a equipe e as etapas. Prazos muito curtos podem exigir uma primeira versão reduzida.",
+      "how": "Escolha uma data no calendário ou deixe em branco se não houver.",
+      "example": "“30/06/2027”."
+     }
+    },
+    {
+     "id": "data_limite",
+     "label": "O projeto possui alguma data limite?",
+     "type": "choice",
+     "help": {
+      "meaning": "Data limite é um prazo que não pode ser ultrapassado, por exemplo, um evento, uma lei ou o fim de um contrato.",
+      "why": "Prazos obrigatórios mudam a forma de planejar e precisam ser conhecidos desde o início.",
+      "how": "Responda e, se sim, informe a data e o motivo.",
+      "example": "“Sim, precisamos estar no ar antes da feira de março”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Qual data e por quê? (opcional)",
+      "help": {
+       "meaning": "Data limite e o motivo dela.",
+       "why": "O motivo ajuda a definir o que precisa estar pronto até essa data.",
+       "how": "Informe a data e a razão.",
+       "example": "“15/03/2027 — lançamento da nova unidade”."
+      }
+     }
+    },
+    {
+     "id": "previsao_investimento",
+     "label": "Existe uma previsão de investimento?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se já existe um valor reservado ou estimado para o projeto.",
+      "why": "Com uma previsão, conseguimos propor a solução mais adequada ao valor e sugerir etapas, se for o caso.",
+      "how": "Escolha a opção. Você não é obrigado a informar valores.",
+      "example": "“Sim, já existe um orçamento aprovado”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao_defini",
+       "label": "Ainda não defini"
+      },
+      {
+       "value": "prefiro_nao",
+       "label": "Prefiro não informar"
+      }
+     ]
+    },
+    {
+     "id": "faixa_investimento",
+     "label": "Qual faixa de investimento considera possível?",
+     "type": "choice",
+     "help": {
+      "meaning": "É o intervalo de valor que você considera possível investir no projeto.",
+      "why": "Diferentes faixas permitem diferentes abordagens. A informação não é um compromisso e serve só para orientar a proposta.",
+      "how": "Escolha a faixa mais próxima ou “Ainda não defini”.",
+      "example": "“Entre R$ 15 mil e R$ 40 mil”."
+     },
+     "options": [
+      {
+       "value": "ate_5k",
+       "label": "Até R$ 5 mil"
+      },
+      {
+       "value": "5k_15k",
+       "label": "De R$ 5 mil a R$ 15 mil"
+      },
+      {
+       "value": "15k_40k",
+       "label": "De R$ 15 mil a R$ 40 mil"
+      },
+      {
+       "value": "40k_100k",
+       "label": "De R$ 40 mil a R$ 100 mil"
+      },
+      {
+       "value": "acima_100k",
+       "label": "Acima de R$ 100 mil"
+      },
+      {
+       "value": "nao_defini",
+       "label": "Ainda não defini"
+      },
+      {
+       "value": "prefiro_nao",
+       "label": "Prefiro não informar"
+      }
+     ]
+    },
+    {
+     "id": "forma_desenvolvimento",
+     "label": "Prefere desenvolver tudo de uma vez ou por etapas?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se você prefere receber a solução completa de uma vez ou em partes, começando pelo mais importante.",
+      "why": "Desenvolver por etapas permite começar a usar mais cedo, distribuir o investimento e ajustar o rumo.",
+      "how": "Escolha a opção. Se não souber, marque “Não sei” e conversamos.",
+      "example": "“Por etapas: primeiro o agendamento, depois o financeiro”."
+     },
+     "options": [
+      {
+       "value": "tudo",
+       "label": "Tudo de uma vez"
+      },
+      {
+       "value": "etapas",
+       "label": "Por etapas"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "title": "Hospedagem e infraestrutura",
+   "short": "Infraestrutura",
+   "intro": "Perguntas sobre o que você já tem de estrutura técnica. Se não souber, marque “Não sei”, sem problema.",
+   "questions": [
+    {
+     "id": "dominio",
+     "label": "Já possui domínio?",
+     "type": "choice",
+     "help": {
+      "meaning": "Domínio é o endereço na internet, como www.suaempresa.com.br.",
+      "why": "Se já existe, precisamos saber onde está registrado para configurar a nova solução.",
+      "how": "Responda e, se sim, informe o endereço.",
+      "example": "“Sim, www.minhaloja.com.br”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Qual é o domínio? (opcional)",
+      "help": {
+       "meaning": "O endereço que você já possui.",
+       "why": "Permite verificar o que está publicado hoje nesse endereço.",
+       "how": "Escreva o endereço completo.",
+       "example": "“minhaloja.com.br”."
+      }
+     }
+    },
+    {
+     "id": "hospedagem",
+     "label": "Já possui hospedagem?",
+     "type": "choice",
+     "help": {
+      "meaning": "Hospedagem é o serviço contratado que mantém o site ou sistema no ar.",
+      "why": "A hospedagem atual pode ou não suportar a nova solução; precisamos avaliar.",
+      "how": "Responda e, se sim, informe a empresa e o plano, se souber.",
+      "example": "“Sim, temos um plano de hospedagem compartilhada”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Qual empresa e plano? (opcional)",
+      "help": {
+       "meaning": "Fornecedor e tipo de plano de hospedagem.",
+       "why": "Cada fornecedor tem limites e recursos diferentes.",
+       "how": "Informe o nome da empresa e o plano. Não informe senhas.",
+       "example": "“Empresa X, plano básico”."
+      }
+     }
+    },
+    {
+     "id": "servidor",
+     "label": "Já possui servidor?",
+     "type": "choice",
+     "help": {
+      "meaning": "Servidor é um computador (próprio ou na nuvem) onde sistemas ficam instalados.",
+      "why": "Sistemas maiores podem precisar de servidor dedicado ou em nuvem.",
+      "how": "Responda e, se sim, diga se é próprio ou em nuvem.",
+      "example": "“Sim, um servidor na nuvem administrado pela nossa TI”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Como é o servidor? (opcional)",
+      "help": {
+       "meaning": "Informações gerais sobre o servidor.",
+       "why": "Ajuda a avaliar compatibilidade e necessidade de ajustes.",
+       "how": "Diga se é próprio ou em nuvem e quem administra. Nunca envie senhas.",
+       "example": "“Servidor próprio na empresa, mantido por um técnico externo”."
+      }
+     }
+    },
+    {
+     "id": "sistema_funcionando",
+     "label": "Já possui algum sistema funcionando?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se existem sistemas em uso hoje relacionados ao projeto.",
+      "why": "Sistemas atuais podem ser integrados, substituídos ou mantidos, e isso muda o planejamento.",
+      "how": "Responda e, se sim, diga quais.",
+      "example": "“Sim, um sistema de vendas e um site antigo”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Quais sistemas? (opcional)",
+      "help": {
+       "meaning": "Sistemas em uso hoje.",
+       "why": "Permite avaliar integração ou substituição.",
+       "how": "Cite os nomes e para que servem.",
+       "example": "“Sistema financeiro e loja virtual”."
+      }
+     }
+    },
+    {
+     "id": "migracao",
+     "label": "Será necessário migrar de outra solução?",
+     "type": "choice",
+     "help": {
+      "meaning": "Migrar é transferir dados, conteúdo ou usuários de uma solução antiga para a nova.",
+      "why": "Migrações exigem planejamento para não perder informações nem interromper o trabalho.",
+      "how": "Responda e, se sim, diga de qual solução.",
+      "example": "“Sim, sair de uma plataforma de loja pronta e trazer os produtos e clientes”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Migrar de onde e o quê? (opcional)",
+      "help": {
+       "meaning": "Origem da migração e o que será transferido.",
+       "why": "Ajuda a estimar o esforço de migração.",
+       "how": "Diga de onde e o que precisa ser levado.",
+       "example": "“De um blog antigo: 300 artigos e imagens”."
+      }
+     }
+    },
+    {
+     "id": "equipe_tecnica",
+     "label": "Existe uma equipe técnica responsável pela infraestrutura?",
+     "type": "choice",
+     "help": {
+      "meaning": "Queremos saber se há pessoas ou empresas que cuidam da parte técnica (servidores, redes, sistemas).",
+      "why": "Saber com quem conversar facilita a configuração, a integração e a manutenção.",
+      "how": "Responda e, se sim, diga se é equipe própria ou terceirizada.",
+      "example": "“Sim, uma empresa terceirizada cuida da nossa TI”."
+     },
+     "options": [
+      {
+       "value": "sim",
+       "label": "Sim"
+      },
+      {
+       "value": "nao",
+       "label": "Não"
+      },
+      {
+       "value": "nao_sei",
+       "label": "Não sei"
+      }
+     ],
+     "detail": {
+      "label": "Própria ou terceirizada? (opcional)",
+      "help": {
+       "meaning": "Quem cuida da infraestrutura hoje.",
+       "why": "Precisaremos alinhar acessos e responsabilidades com essa equipe.",
+       "how": "Informe o tipo de equipe. Não informe senhas.",
+       "example": "“Equipe própria de duas pessoas”."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "arquivos",
+   "title": "Arquivos e referências",
+   "short": "Arquivos",
+   "intro": "Se tiver materiais que ajudem a entender o projeto, envie aqui. Arquivos são opcionais.",
+   "questions": [
+    {
+     "id": "anexos",
+     "label": "Anexe imagens, PDFs, documentos, planilhas, apresentações ou outros materiais",
+     "type": "files",
+     "help": {
+      "meaning": "Espaço para enviar arquivos que ajudem a explicar o projeto: logotipo, fotos, modelos de documentos, planilhas, rascunhos, apresentações.",
+      "why": "Materiais concretos evitam interpretações erradas e aceleram a análise.",
+      "how": "Toque em “Escolher arquivos” e selecione. Veja os formatos e o tamanho máximo abaixo do botão. Não envie documentos com dados pessoais de terceiros sem necessidade.",
+      "example": "“Logotipo.png”, “Planilha de pedidos.xlsx”, “Rascunho das telas.pdf”."
+     }
+    },
+    {
+     "id": "anexos_descricao",
+     "label": "Quer explicar os arquivos enviados?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço para dizer o que é cada arquivo e por que ele é importante.",
+      "why": "Nem sempre o nome do arquivo deixa claro o que ele mostra.",
+      "how": "Escreva uma linha para cada arquivo.",
+      "example": "“Planilha.xlsx: é como controlamos os pedidos hoje”."
+     }
+    },
+    {
+     "id": "links_referencia",
+     "label": "Links de referência",
+     "type": "links",
+     "help": {
+      "meaning": "Endereços na internet de materiais úteis: vídeos, pastas compartilhadas, documentos on-line, sites de referência.",
+      "why": "Links permitem compartilhar materiais grandes demais para anexar.",
+      "how": "Cole um link por linha. Se for uma pasta compartilhada, confirme que o acesso está liberado.",
+      "example": "“https://drive.exemplo.com/pasta-do-projeto”."
+     },
+     "placeholder": "https://...\nhttps://..."
+    }
+   ]
+  },
+  {
+   "id": "observacoes",
+   "title": "Observações finais",
+   "short": "Observações",
+   "intro": "Último passo antes da revisão.",
+   "questions": [
+    {
+     "id": "observacoes",
+     "label": "Existe alguma informação importante sobre seu projeto que não perguntamos?",
+     "type": "textarea",
+     "help": {
+      "meaning": "Espaço livre para qualquer informação que você considere importante e que não apareceu nas perguntas.",
+      "why": "Detalhes que parecem pequenos podem mudar a solução: restrições, preferências, experiências ruins anteriores ou expectativas.",
+      "how": "Escreva à vontade, com suas palavras.",
+      "example": "“Já tivemos uma experiência ruim com um fornecedor; precisamos de acompanhamento próximo e treinamento da equipe”."
+     },
+     "rows": 8
+    }
+   ]
+  }
+ ]
+}
